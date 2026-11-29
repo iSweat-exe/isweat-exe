@@ -15,7 +15,7 @@ A high-performance user-mode drawing tablet driver written in Rust, designed to 
       <img alt="Releases" src="https://img.shields.io/github/v/release/Next-Tablet-Driver/NextTabletDriver?include_prereleases&label=release">
     </a>
     <a href="https://github.com/Next-Tablet-Driver/NextTabletDriver/actions/workflows/rust-quality-check.yml">
-      <img alt="CI/CD" src="https://github.com/Next-Tablet-Driver/NextTabletDriver/actions/workflows/rust-quality-check.yml/badge.svg">
+      <img alt="CI/CD" src="https://github.com/Next-Tablet-Driver/NextTabletDriver/actions/workflows/ci.yml/badge.svg">
     </a>
     <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue">
     <img alt="License" src="https://img.shields.io/badge/license-MIT-green">

@@ -50,6 +50,7 @@ A high-performance user-mode drawing tablet driver written in Rust, designed to 
 
 ## 🔰 Learned This Year
 *   [x] Python fundamentals
+*   [x] C fundamentals
 
 ---
 

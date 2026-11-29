@@ -28,7 +28,7 @@ A high-performance user-mode drawing tablet driver written in Rust, designed to 
 
 ## ⚙️ Stack & Tools
 *   **Languages:** Rust, Go, Python
-*   **Design & Dev:** Figma, VS Code
+*   **Design & Dev:** Figma, Zed (💖)
 *   **Daily Drivers:** Discord, Notion / Notes, and AI-assisted workflows
 
 > [!NOTE]

@@ -1,68 +1,53 @@
-<img src="./logo.png" align="left" width="200"/>
+<!-- Header -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" alt="iSweat" width="100%"></picture>
 
-### NextTabletDriver
+<!-- Stack & Tools -->
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-stack-dark.svg"><img src="./assets/section-stack-light.svg" alt="Stack &amp; Tools" width="100%"></picture>
 
-A high-performance user-mode drawing tablet driver written in Rust, designed to minimize input lag. A modern alternative to OpenTabletDriver.
-
-<a href="https://github.com/Next-Tablet-Driver/NextTabletDriver">Website</a> •
-<a href="https://github.com/Next-Tablet-Driver/NextTabletDriver">Download</a> •
-<a href="https://github.com/Next-Tablet-Driver/NextTabletDriver">Docs</a> •
-<a href="https://github.com/Next-Tablet-Driver/NextTabletDriver">Contribute</a> •
-<a href="https://github.com/Next-Tablet-Driver/NextTabletDriver">Release Notes</a>
-
-  <p>
-    <a href="https://github.com/Next-Tablet-Driver/NextTabletDriver/releases">
-      <img alt="Releases" src="https://img.shields.io/github/v/release/Next-Tablet-Driver/NextTabletDriver?include_prereleases&label=release">
-    </a>
-    <a href="https://github.com/Next-Tablet-Driver/NextTabletDriver/actions/workflows/rust-quality-check.yml">
-      <img alt="CI/CD" src="https://github.com/Next-Tablet-Driver/NextTabletDriver/actions/workflows/ci.yml/badge.svg">
-    </a>
-    <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue">
-    <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
-  </p>
-
----
-
-# Hey, I'm iSweat 👋
-> Developer focused on low-level, hands-on projects. I build things I'm genuinely invested in, with an emphasis on quality over quantity.
-
-## ⚙️ Stack & Tools
-*   **Languages:** Rust, Go, Python
-*   **Design & Dev:** Figma, Zed
-*   **Daily Drivers:** Discord, Notion / Notes, and AI-assisted workflows
+- **Languages:** Rust, C, TypeScript and Python
+- **Design & Dev:** Figma, Zed
+- **Daily Drivers:** Discord, Notes, and Claude
 
 > [!NOTE]
-> **I have a strong interest in reverse engineering** I enjoy digging into how hardware and software work under the hood.
-> 
-> **Current project:** NextTabletDriver Updates [Very Soon..]
+> **I'd love to build custom firmware for keyboards, mice and other IoT devices.** I enjoy understanding how they work and why they were designed that way, including the constraints that shaped them.
+>
 
----
+<!-- Current Focus -->
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-focus-dark.svg"><img src="./assets/section-focus-light.svg" alt="Current Focus" width="100%"></picture>
 
-## 👀 Current Focus
-**[NextTabletDriver](https://github.com/Next-Tablet-Driver/NextTabletDriver)** is my flagship project and the one I'm most proud of.
+- I'm currently exploring ideas for software and other projects that I can turn into a **sustainable source of income**.
+- *Got an idea or a problem worth solving? Feel free to reach out!*
 
-> I maintain 83 repositories in total, most of them private. I'm gradually opening more of them up as they reach a stable, shareable state.
+<!-- Goals for 2026 -->
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-goals-dark.svg"><img src="./assets/section-goals-light.svg" alt="Goals for 2026" width="100%"></picture>
 
-## 🎯 Goals for 2026
-*   [x] Get comfortable with Python
-*   [ ] Bring **NextTabletDriver** to a polished, stable release (current)
-*   [ ] Open-source more of my private projects (soon)
+- [ ] Make money with a project.
+- [ ] Deepen my knowledge of C.
+- [ ] Reach an A2 level in Russian.
+- [ ] Become fluent in English.
 
-## 🔰 Learned This Year
-*   [x] Python fundamentals
-*   [x] C fundamentals
+<!-- Learned This Year -->
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-learned-dark.svg"><img src="./assets/section-learned-light.svg" alt="Learned This Year" width="100%"></picture>
 
----
+- Nothing for now, I'm making progress...
 
-## 🧠 Learning Next
-Expanding into more creative disciplines, such as drawing and 3D modeling, to complement my technical work.
+<!-- Learning Next -->
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-learning-dark.svg"><img src="./assets/section-learning-light.svg" alt="Learning Next" width="100%"></picture>
 
-## 💖 What I Love
-Design • Drawing • Programming... I'm drawn to creative work in all its forms.
+- Nothing for now.
 
----
+<!-- What I Love -->
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-love-dark.svg"><img src="./assets/section-love-light.svg" alt="What I Love" width="100%"></picture>
 
-## 📬 How you can reach me?
-The best way to reach me is on Discord: **isweatmc**
+I love art and motion design. I'm still finding my own style, and I keep improving and learning new tools to create with. I also love programming, designing systems and solving problems.
 
-[![wakatime](https://wakatime.com/badge/user/fccac2f4-c159-4e68-a529-65067da24220.svg)](https://wakatime.com/@fccac2f4-c159-4e68-a529-65067da24220)
+<!-- How to reach me -->
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-reach-dark.svg"><img src="./assets/section-reach-light.svg" alt="How to reach me" width="100%"></picture>
+
+The best way to reach me is on Discord: **[isweatmc](https://discord.com/users/1138590489176707093)**
+
+You're never bothering me by reaching out. Ask me anything, I'll be happy to answer!
+- *Got an idea or a problem worth solving? I'd love to hear it!*
+
+<!-- Footer -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer-light.svg" alt="come say hi" width="100%"></picture>
